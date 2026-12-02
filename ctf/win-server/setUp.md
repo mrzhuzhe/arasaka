@@ -35,3 +35,26 @@ Get-WindowsFeature -Name *AD*
 Install-ADDSForest -DomainName testzz1.com
 
 Notice: In default windows use computer name as domain, if you setup a forest , you also set up a domain , computer name login will be disabled immediately, you can only login by your domain name
+
+
+9. setup windows proxy
+
+// check
+netsh winhttp show proxy
+
+// set
+netsh winhttp set proxy "10.0.2.2:7890"
+
+// test 
+Invoke-WebRequest https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe -UseBasicParsing
+
+// unset
+Todo
+
+// set path need restart cmd and powershell
+[Environment]::SetEnvironmentVariable("Path", $env:Path + ";C:\Program Files\7-Zip", "User")
+
+
+[Environment]::SetEnvironmentVariable("Path", "C:\Users\sanszhu\radare2\bin", "User")
+
+
