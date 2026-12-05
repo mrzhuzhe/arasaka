@@ -1,0 +1,10 @@
+1. enum
+nxc smb dc1.ping.htb --generate-hosts-file hosts
+
+nxc smb dc1.ping.htb --generate-krb5-file krb5.conf
+
+// time skew error KRB_AP_ERR_SKEW 
+ntpdate dc1.ping.htb
+
+// -k is use kerberos auth
+nxc smb dc1.ping.htb -u c.roberts -p AssumedBreach123 -k
