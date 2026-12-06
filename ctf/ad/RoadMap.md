@@ -4,10 +4,12 @@
 3. ADDC 
 4. DPAPI roaming
 
-## Todos
+## Enum
 1. kerberoasting
 2. as-reproast
 3. group-managed-service-accounts
+4. bloodHound-CE / bloodhound-ce-python
+
 
 ## Kerberos error
 1. KRB_AP_ERR_SKEW time skew fail
