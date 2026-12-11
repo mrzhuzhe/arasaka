@@ -13,7 +13,10 @@
 6. appdata C:\Users\Pong_gMSA$\AppData\Roaming\Microsoft\Windows\PowerShell\PSReadLine\ConsoleHost_history.txt
 7. programdata C:\programdata 
 8. RBCD / S4U2Proxy abuse
+9. kvno
+10. potato
 
+ 
 ## Kerberos error
 1. KRB_AP_ERR_SKEW time skew fail
 2. STATUS_NOT_SUPPORTED need use kerberos auth 
