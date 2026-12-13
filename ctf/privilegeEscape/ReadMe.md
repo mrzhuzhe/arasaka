@@ -47,3 +47,9 @@ find /etc /opt /usr/local /var -group pos-ops -ls 2>/dev/null
 
 15. learn here
 https://github.com/peass-ng/PEASS-ng
+
+16. checkout mail
+/var/spool/mail/
+/var/mail 
+
+17. ldd --version

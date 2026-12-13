@@ -12,3 +12,5 @@
 4. with proxy , notice proxychain not working
 
 ./ffuf -x socks5://127.0.0.1:1080 -w DirBuster-2007_directory-list-2.3-small.txt -u http://127.0.0.1:34195/FUZZ 
+
+5. ./ffuf -w DirBuster-2007_directory-list-2.3-small.txt -u http://starofus.xyz/FUZZ -H "Cookie: PHPSESSID=j7mop8a8m2h7lbg92npkmq0cbl"

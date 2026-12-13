@@ -1,0 +1,2 @@
+1. overlayfs cve-2023-0386 kernel version lower than 6.2. https://securitylabs.datadoghq.com/articles/overlayfs-cve-2023-0386/
+2. 2023 buffer overflow vulnerability in the GNU C https://github.com/KernelKrise/CVE-2023-4911
