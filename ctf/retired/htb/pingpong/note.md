@@ -2,6 +2,7 @@
 1. https://github.com/0x0z0n/Research/blob/31bd65fa49a44629d0c1fcdafaa0c1452f1bc7e7/posts/Scaffold/Scaffold.md
 2. https://0xdf.gitlab.io/2026/11/21/htb-pingpong.html
 3. official writeup
+4. retired before solve https://github.com/0x0z0n/Research/blob/31bd65fa49a44629d0c1fcdafaa0c1452f1bc7e7/posts/Trustfall/Trustfall.md
 
 nmap -A -sC -Pn 10.129.245.56
 Starting Nmap 7.99 ( https://nmap.org ) at 2026-12-05 08:51 +0000
