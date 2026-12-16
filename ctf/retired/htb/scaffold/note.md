@@ -8,3 +8,4 @@ group type -2147483646 security, Universal group 0xffffffff80000002 Notice this 
 https://learn.microsoft.com/en-us/windows/win32/adschema/a-grouptype
 
 5. windows DCOM
+8. why pfx is crackable
