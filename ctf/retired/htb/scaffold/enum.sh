@@ -31,4 +31,5 @@ nxc ldap dc.scaffold.htb -u j.harris -p 'Harr1sHelpdesk2026!Breach' -k -M groupm
 
 KRB5CCNAME=j.harris.ccache bloodyAD --host dc.scaffold.htb -d scaffold.htb -k get writable
 
-KRB5CCNAME=j.harris.ccache bloodhound-ce-python -d scaffold.htb -k -u j.harris -p 'Harr1sHelpdesk2026!Breach' --auth-method kerberos  -ns 10.129.246.248 --zip --use-ldaps
+
+KRB5CCNAME=j.harris.ccache bloodhound-ce-python -d scaffold.htb -u j.harris -p 'Harr1sHelpdesk2026!Breach' -ns 10.129.246.248 --zip -c ALl
