@@ -2,7 +2,7 @@
 # Practice 
 
 1. handle trash code "UD2" by sigaction https://nihirzala.medium.com/behind-the-scene-hackthebox-97306cada76e
-
+2. why repz ret https://repzret.org/p/repzret/
 
 
 # GCC-debug
